@@ -1,0 +1,6 @@
+{
+  "name": "NoteSwift Summarizer",
+  "description": "A high-impact brutalist summarizer for PDF and TXT files powered by Gemini AI, featuring PDF text extraction and customizable summary lengths.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

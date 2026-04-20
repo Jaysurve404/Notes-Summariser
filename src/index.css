@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-electric-lime: #E0FF00;
+  --color-deep-black: #0A0A0A;
+  --color-brutal-gray: #1a1a1a;
+
+  --shadow-brutal: 20px 20px 0px var(--color-brutal-gray);
+  --shadow-brutal-sm: 4px 4px 0px #ffffff;
+}
+
+@layer base {
+  body {
+    @apply bg-deep-black text-zinc-100 font-sans antialiased selection:bg-electric-lime selection:text-black;
+  }
+}
+
+@layer components {
+  .brutal-border {
+    @apply border-2 border-zinc-100;
+  }
+  
+  .brutal-panel {
+    @apply bg-white text-black shadow-brutal border-4 border-black;
+  }
+
+  .label-mono {
+    @apply font-mono text-[10px] uppercase tracking-[0.2em] text-zinc-400;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-deep-black;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-zinc-800 border-2 border-deep-black;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-electric-lime;
+}
